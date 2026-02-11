@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Database
+data/database.db
+data/database.db-*
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store

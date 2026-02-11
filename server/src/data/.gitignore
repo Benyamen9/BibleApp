@@ -1,0 +1,6 @@
+# Ignorer le fichier de base de données
+database.db
+database.db-*
+
+# Mais garder le dossier
+!.gitignore
